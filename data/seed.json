@@ -1,0 +1,38 @@
+{
+  "business": {"name": "Demo Traders", "upi_id": "demo@upi"},
+  "settings": {"min_gap_days": 3, "escalate_after_days": 30, "broken_limit": 2, "max_reminders": 3},
+  "templates": {},
+  "customers": {
+    "C1": {"name": "Arun Stores", "language": "en", "avg_days_late": 2, "broken_promises": 0, "paid_count": 8, "tone": "auto", "notes": ""},
+    "C2": {"name": "Meena Traders", "language": "ta", "avg_days_late": 3, "broken_promises": 0, "paid_count": 6, "tone": "auto", "notes": ""},
+    "C3": {"name": "Kavin Electricals", "language": "tl", "avg_days_late": 22, "broken_promises": 0, "paid_count": 5, "tone": "auto", "notes": ""},
+    "C4": {"name": "Selvi Tailors", "language": "ta", "avg_days_late": 10, "broken_promises": 0, "paid_count": 4, "tone": "auto", "notes": ""},
+    "C5": {"name": "Ravi Hardware", "language": "en", "avg_days_late": 35, "broken_promises": 2, "paid_count": 3, "tone": "auto", "notes": ""},
+    "C6": {"name": "Priya Bakery", "language": "ta", "avg_days_late": 8, "broken_promises": 0, "paid_count": 5, "tone": "auto", "notes": ""},
+    "C7": {"name": "Nila Mobiles", "language": "en", "avg_days_late": 5, "broken_promises": 0, "paid_count": 3, "tone": "auto", "notes": ""},
+    "C8": {"name": "Bharathi Agencies", "language": "en", "avg_days_late": 12, "broken_promises": 0, "paid_count": 6, "tone": "auto", "notes": ""}
+  },
+  "invoices": [
+    {"id": "INV-001", "customer_id": "C1", "amount": 5000, "paid_amount": 0, "due_date": "2026-12-20", "promise_date": null, "last_reminder": null, "disputed": false, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""},
+    {"id": "INV-002", "customer_id": "C2", "amount": 12000, "paid_amount": 0, "due_date": "2026-12-12", "promise_date": null, "last_reminder": null, "disputed": false, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""},
+    {"id": "INV-003", "customer_id": "C3", "amount": 8500, "paid_amount": 0, "due_date": "2026-12-21", "promise_date": null, "last_reminder": null, "disputed": false, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""},
+    {"id": "INV-004", "customer_id": "C4", "amount": 3200, "paid_amount": 0, "due_date": "2026-12-13", "promise_date": "2026-12-20", "last_reminder": null, "disputed": false, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""},
+    {"id": "INV-005", "customer_id": "C5", "amount": 22000, "paid_amount": 0, "due_date": "2026-11-10", "promise_date": null, "last_reminder": null, "disputed": false, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""},
+    {"id": "INV-006", "customer_id": "C6", "amount": 4000, "paid_amount": 0, "due_date": "2026-12-28", "promise_date": null, "last_reminder": null, "disputed": false, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""},
+    {"id": "INV-007", "customer_id": "C7", "amount": 9000, "paid_amount": 0, "due_date": "2026-12-10", "promise_date": null, "last_reminder": null, "disputed": true, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""},
+    {"id": "INV-008", "customer_id": "C8", "amount": 10000, "paid_amount": 4000, "due_date": "2026-12-14", "promise_date": null, "last_reminder": null, "disputed": false, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""},
+    {"id": "INV-009", "customer_id": "C1", "amount": 2500, "paid_amount": 2500, "due_date": "2026-12-01", "promise_date": null, "last_reminder": null, "disputed": false, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""},
+    {"id": "INV-010", "customer_id": "C6", "amount": 1800, "paid_amount": 0, "due_date": "2026-12-15", "promise_date": "2026-12-27", "last_reminder": null, "disputed": false, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""},
+    {"id": "INV-011", "customer_id": "C2", "amount": 700, "paid_amount": 0, "due_date": "2026-12-18", "promise_date": null, "last_reminder": "2026-12-23", "reminders_sent": 1, "disputed": false, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""},
+    {"id": "INV-012", "customer_id": "C8", "amount": 3000, "paid_amount": 0, "due_date": "2026-12-19", "promise_date": null, "last_reminder": null, "disputed": false, "needs_check": false, "last_reply": null, "hold_until": null, "needs_owner": ""}
+  ],
+  "activity": [
+    {"sample": true, "date": "2026-11-30", "invoice_id": null, "customer_id": "C2", "type": "payment", "text": "Sample history: payment of ₹6500 for an older bill.", "amount": 6500},
+    {"sample": true, "date": "2026-12-03", "invoice_id": "INV-009", "customer_id": "C1", "type": "payment", "text": "Sample history: payment of ₹2500, paid in full.", "amount": 2500},
+    {"sample": true, "date": "2026-12-10", "invoice_id": "INV-007", "customer_id": "C7", "type": "dispute", "text": "Sample history: customer says the amount is wrong.", "amount": null},
+    {"sample": true, "date": "2026-12-16", "invoice_id": "INV-004", "customer_id": "C4", "type": "promise", "text": "Sample history: customer promised to pay on 2026-12-20.", "amount": null},
+    {"sample": true, "date": "2026-12-18", "invoice_id": "INV-008", "customer_id": "C8", "type": "payment", "text": "Sample history: part payment of ₹4000.", "amount": 4000},
+    {"sample": true, "date": "2026-12-22", "invoice_id": "INV-010", "customer_id": "C6", "type": "promise", "text": "Sample history: customer promised to pay on 2026-12-27.", "amount": null},
+    {"sample": true, "date": "2026-12-23", "invoice_id": "INV-011", "customer_id": "C2", "type": "approve", "text": "Sample history: you approved a gentle reminder.", "amount": null}
+  ]
+}

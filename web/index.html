@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment Reminder Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div>
+          <p class="brand-name">Payment Reminder Agent</p>
+          <p class="brand-biz" id="business">Loading</p>
+        </div>
+        <button type="button" class="btn btn-small menu-btn" id="menu" aria-expanded="false" aria-controls="side-body">Menu</button>
+      </div>
+      <div class="side-body" id="side-body">
+        <nav class="nav" id="nav" aria-label="Main"></nav>
+        <div class="side-foot">
+          <label class="field">
+            <span class="field-label">Today</span>
+            <input type="date" id="today" value="2026-12-24">
+          </label>
+          <p class="writer" id="writer"></p>
+        </div>
+      </div>
+    </aside>
+    <main class="main" id="main">
+      <p class="error" id="error" role="alert" hidden></p>
+      <div class="view" id="view"><p class="muted">Loading invoices.</p></div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="/vendor/qrcode.js"></script>
+  <script src="/js/util.js"></script>
+  <script src="/js/today.js"></script>
+  <script src="/js/detail.js"></script>
+  <script src="/js/lists.js"></script>
+  <script src="/js/insights.js"></script>
+  <script src="/js/extras.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
